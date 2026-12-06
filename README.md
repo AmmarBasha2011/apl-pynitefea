@@ -1,0 +1,304 @@
+# مكتبة pynitefea للغة APL
+
+مكتبة Pynite للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `Pynite`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل pynitefea
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد Pynite
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `Pynite`، فلازم تكون متسطبة:
+
+```
+pip install PyNiteFEA
+```
+
+## الكلمات اللي بتضيفها
+
+**274 عنصراً عربياً** (الدوال: 259، الثوابت: 15).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `بينيت_VTK_وريتير_VTK_وريتير` | `Pynite.VTKWriter.VTKWriter` | دالة |
+| `بينيت_VTK_وريتير_VTK_وريتير_افتح_ين_بارافيو` | `Pynite.VTKWriter.VTKWriter.open_in_paraview` | دالة |
+| `بينيت_VTK_وريتير_VTK_وريتير_اكتب_إلى_فتك` | `Pynite.VTKWriter.VTKWriter.write_to_vtk` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D` | `Pynite.Plate3D.Plate3D` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_B_م` | `Pynite.Plate3D.Plate3D.B_m` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_D` | `Pynite.Plate3D.Plate3D.D` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_F` | `Pynite.Plate3D.Plate3D.F` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_FER` | `Pynite.Plate3D.Plate3D.FER` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_J` | `Pynite.Plate3D.Plate3D.J` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_T` | `Pynite.Plate3D.Plate3D.T` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_د` | `Pynite.Plate3D.Plate3D.d` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_دب` | `Pynite.Plate3D.Plate3D.Db` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_دم` | `Pynite.Plate3D.Plate3D.Dm` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_شير` | `Pynite.Plate3D.Plate3D.shear` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_ف` | `Pynite.Plate3D.Plate3D.f` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_فير` | `Pynite.Plate3D.Plate3D.fer` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_كي` | `Pynite.Plate3D.Plate3D.Ke` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_كي_2` | `Pynite.Plate3D.Plate3D.ke` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_كي_ب` | `Pynite.Plate3D.Plate3D.ke_b` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_كي_م` | `Pynite.Plate3D.Plate3D.ke_m` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_مومينت` | `Pynite.Plate3D.Plate3D.moment` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_ميمبران` | `Pynite.Plate3D.Plate3D.membrane` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_هيغت` | `Pynite.Plate3D.Plate3D.height` | دالة |
+| `بينيت_بلات_3_D_بلات_3_D_ويدث` | `Pynite.Plate3D.Plate3D.width` | دالة |
+| `بينيت_بيم_سيج_Y_بيم_سيج_Y` | `Pynite.BeamSegY.BeamSegY` | دالة |
+| `بينيت_بيم_سيج_Y_بيم_سيج_Y_أدنى_مومينت` | `Pynite.BeamSegY.BeamSegY.min_moment` | دالة |
+| `بينيت_بيم_سيج_Y_بيم_سيج_Y_أقصى_مومينت` | `Pynite.BeamSegY.BeamSegY.max_moment` | دالة |
+| `بينيت_بيم_سيج_Y_بيم_سيج_Y_ديفليكتيون` | `Pynite.BeamSegY.BeamSegY.deflection` | دالة |
+| `بينيت_بيم_سيج_Y_بيم_سيج_Y_سلوب` | `Pynite.BeamSegY.BeamSegY.slope` | دالة |
+| `بينيت_بيم_سيج_Y_بيم_سيج_Y_مومينت` | `Pynite.BeamSegY.BeamSegY.moment` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z` | `Pynite.BeamSegZ.BeamSegZ` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أدنى_اكسيال` | `Pynite.BeamSegZ.BeamSegZ.min_axial` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أدنى_تورسيون` | `Pynite.BeamSegZ.BeamSegZ.min_torsion` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أدنى_شير` | `Pynite.BeamSegZ.BeamSegZ.min_shear` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أدنى_مومينت` | `Pynite.BeamSegZ.BeamSegZ.min_moment` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أقصى_اكسيال` | `Pynite.BeamSegZ.BeamSegZ.max_axial` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أقصى_تورسيون` | `Pynite.BeamSegZ.BeamSegZ.max_torsion` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أقصى_شير` | `Pynite.BeamSegZ.BeamSegZ.max_shear` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_أقصى_مومينت` | `Pynite.BeamSegZ.BeamSegZ.max_moment` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_اكسيال` | `Pynite.BeamSegZ.BeamSegZ.axial` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_اكسيال_ديفليكتيون` | `Pynite.BeamSegZ.BeamSegZ.axial_deflection` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_تورسيون` | `Pynite.BeamSegZ.BeamSegZ.torsion` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_ديفليكتيون` | `Pynite.BeamSegZ.BeamSegZ.deflection` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_سلوب` | `Pynite.BeamSegZ.BeamSegZ.slope` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_شير` | `Pynite.BeamSegZ.BeamSegZ.shear` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_طول` | `Pynite.BeamSegZ.BeamSegZ.length` | دالة |
+| `بينيت_بيم_سيج_Z_بيم_سيج_Z_مومينت` | `Pynite.BeamSegZ.BeamSegZ.moment` | دالة |
+| `بينيت_تري_3_D_تري_3_D` | `Pynite.Tri3D.Tri3D` | دالة |
+| `بينيت_تري_3_D_تري_3_D_B_م` | `Pynite.Tri3D.Tri3D.B_m` | دالة |
+| `بينيت_تري_3_D_تري_3_D_D` | `Pynite.Tri3D.Tri3D.D` | دالة |
+| `بينيت_تري_3_D_تري_3_D_F` | `Pynite.Tri3D.Tri3D.F` | دالة |
+| `بينيت_تري_3_D_تري_3_D_FER` | `Pynite.Tri3D.Tri3D.FER` | دالة |
+| `بينيت_تري_3_D_تري_3_D_J` | `Pynite.Tri3D.Tri3D.J` | دالة |
+| `بينيت_تري_3_D_تري_3_D_T` | `Pynite.Tri3D.Tri3D.T` | دالة |
+| `بينيت_تري_3_D_تري_3_D_د` | `Pynite.Tri3D.Tri3D.d` | دالة |
+| `بينيت_تري_3_D_تري_3_D_دب` | `Pynite.Tri3D.Tri3D.Db` | دالة |
+| `بينيت_تري_3_D_تري_3_D_دم` | `Pynite.Tri3D.Tri3D.Dm` | دالة |
+| `بينيت_تري_3_D_تري_3_D_شير` | `Pynite.Tri3D.Tri3D.shear` | دالة |
+| `بينيت_تري_3_D_تري_3_D_ف` | `Pynite.Tri3D.Tri3D.f` | دالة |
+| `بينيت_تري_3_D_تري_3_D_فير` | `Pynite.Tri3D.Tri3D.fer` | دالة |
+| `بينيت_تري_3_D_تري_3_D_كي` | `Pynite.Tri3D.Tri3D.Ke` | دالة |
+| `بينيت_تري_3_D_تري_3_D_كي_2` | `Pynite.Tri3D.Tri3D.ke` | دالة |
+| `بينيت_تري_3_D_تري_3_D_كي_ب` | `Pynite.Tri3D.Tri3D.ke_b` | دالة |
+| `بينيت_تري_3_D_تري_3_D_كي_م` | `Pynite.Tri3D.Tri3D.ke_m` | دالة |
+| `بينيت_تري_3_D_تري_3_D_مومينت` | `Pynite.Tri3D.Tri3D.moment` | دالة |
+| `بينيت_تري_3_D_تري_3_D_ميمبران` | `Pynite.Tri3D.Tri3D.membrane` | دالة |
+| `بينيت_تري_3_D_تري_3_D_هيغت` | `Pynite.Tri3D.Tri3D.height` | دالة |
+| `بينيت_تري_3_D_تري_3_D_ويدث` | `Pynite.Tri3D.Tri3D.width` | دالة |
+| `بينيت_ثابت_نهاية_ريكتيونس_FER_اكسيال_بت_حمّل` | `Pynite.FixedEndReactions.FER_AxialPtLoad` | دالة |
+| `بينيت_ثابت_نهاية_ريكتيونس_FER_اكسيال_لين_حمّل` | `Pynite.FixedEndReactions.FER_AxialLinLoad` | دالة |
+| `بينيت_ثابت_نهاية_ريكتيونس_FER_بت_حمّل` | `Pynite.FixedEndReactions.FER_PtLoad` | دالة |
+| `بينيت_ثابت_نهاية_ريكتيونس_FER_توركوي` | `Pynite.FixedEndReactions.FER_Torque` | دالة |
+| `بينيت_ثابت_نهاية_ريكتيونس_FER_لين_حمّل` | `Pynite.FixedEndReactions.FER_LinLoad` | دالة |
+| `بينيت_ثابت_نهاية_ريكتيونس_FER_مومينت` | `Pynite.FixedEndReactions.FER_Moment` | دالة |
+| `بينيت_حمّل_كومبو_حمّل_كومبو` | `Pynite.LoadCombo.LoadCombo` | دالة |
+| `بينيت_حمّل_كومبو_حمّل_كومبو_أضف_حمّل_كاس` | `Pynite.LoadCombo.LoadCombo.AddLoadCase` | دالة |
+| `بينيت_حمّل_كومبو_حمّل_كومبو_احذف_حمّل_كاس` | `Pynite.LoadCombo.LoadCombo.DeleteLoadCase` | دالة |
+| `بينيت_ريبورتينج_إنشاء_ريبورت` | `Pynite.Reporting.create_report` | دالة |
+| `بينيت_ريبورتينج_جلب_وختملتوبدف_مسار` | `Pynite.Reporting.get_wkhtmltopdf_path` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D` | `Pynite.Spring3D.Spring3D` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_D` | `Pynite.Spring3D.Spring3D.D` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_F` | `Pynite.Spring3D.Spring3D.F` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_L` | `Pynite.Spring3D.Spring3D.L` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_T` | `Pynite.Spring3D.Spring3D.T` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_اكسيال` | `Pynite.Spring3D.Spring3D.axial` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_د` | `Pynite.Spring3D.Spring3D.d` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_ف` | `Pynite.Spring3D.Spring3D.f` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_كي` | `Pynite.Spring3D.Spring3D.Ke` | دالة |
+| `بينيت_سبرينج_3_D_سبرينج_3_D_كي_2` | `Pynite.Spring3D.Spring3D.ke` | دالة |
+| `بينيت_سيكتيون_ستيل_سيكتيون` | `Pynite.Section.SteelSection` | دالة |
+| `بينيت_سيكتيون_ستيل_سيكتيون_G` | `Pynite.Section.SteelSection.G` | دالة |
+| `بينيت_سيكتيون_ستيل_سيكتيون_في` | `Pynite.Section.SteelSection.Phi` | دالة |
+| `بينيت_سيكتيون_سيكتيون` | `Pynite.Section.Section` | دالة |
+| `بينيت_سيكتيون_سيكتيون_G` | `Pynite.Section.Section.G` | دالة |
+| `بينيت_سيكتيون_سيكتيون_في` | `Pynite.Section.Section.Phi` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير` | `Pynite.PhysMember.PhysMember` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أدنى_اكسيال` | `Pynite.PhysMember.PhysMember.min_axial` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أدنى_توركوي` | `Pynite.PhysMember.PhysMember.min_torque` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أدنى_ديفليكتيون` | `Pynite.PhysMember.PhysMember.min_deflection` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أدنى_شير` | `Pynite.PhysMember.PhysMember.min_shear` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أدنى_مومينت` | `Pynite.PhysMember.PhysMember.min_moment` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أقصى_اكسيال` | `Pynite.PhysMember.PhysMember.max_axial` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أقصى_توركوي` | `Pynite.PhysMember.PhysMember.max_torque` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أقصى_ديفليكتيون` | `Pynite.PhysMember.PhysMember.max_deflection` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أقصى_شير` | `Pynite.PhysMember.PhysMember.max_shear` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_أقصى_مومينت` | `Pynite.PhysMember.PhysMember.max_moment` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_اكسيال` | `Pynite.PhysMember.PhysMember.axial` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_اكسيال_اري` | `Pynite.PhysMember.PhysMember.axial_array` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_بلوت_اكسيال` | `Pynite.PhysMember.PhysMember.plot_axial` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_بلوت_توركوي` | `Pynite.PhysMember.PhysMember.plot_torque` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_بلوت_ديفليكتيون` | `Pynite.PhysMember.PhysMember.plot_deflection` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_بلوت_شير` | `Pynite.PhysMember.PhysMember.plot_shear` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_بلوت_مومينت` | `Pynite.PhysMember.PhysMember.plot_moment` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_توركوي` | `Pynite.PhysMember.PhysMember.torque` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_توركوي_اري` | `Pynite.PhysMember.PhysMember.torque_array` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_جد_ميمبير` | `Pynite.PhysMember.PhysMember.find_member` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_ديسكريتيز` | `Pynite.PhysMember.PhysMember.descritize` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_ديفليكتيون` | `Pynite.PhysMember.PhysMember.deflection` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_ديفليكتيون_اري` | `Pynite.PhysMember.PhysMember.deflection_array` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_ريل_ديفليكتيون` | `Pynite.PhysMember.PhysMember.rel_deflection` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_شير` | `Pynite.PhysMember.PhysMember.shear` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_شير_اري` | `Pynite.PhysMember.PhysMember.shear_array` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_مومينت` | `Pynite.PhysMember.PhysMember.moment` | دالة |
+| `بينيت_فيس_ميمبير_فيس_ميمبير_مومينت_اري` | `Pynite.PhysMember.PhysMember.moment_array` | دالة |
+| `بينيت_فيسواليزاتيون_رينديرير` | `Pynite.Visualization.Renderer` | دالة |
+| `بينيت_فيسواليزاتيون_رينديرير_حدّث` | `Pynite.Visualization.Renderer.update` | دالة |
+| `بينيت_فيسواليزاتيون_رينديرير_ريندير_موديل` | `Pynite.Visualization.Renderer.render_model` | دالة |
+| `بينيت_فيسواليزاتيون_رينديرير_سكرينشوت` | `Pynite.Visualization.Renderer.screenshot` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_اري_حمّل` | `Pynite.Visualization.VisAreaLoad` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_بت_حمّل` | `Pynite.Visualization.VisPtLoad` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_ديست_حمّل` | `Pynite.Visualization.VisDistLoad` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_ديفورميد_سبرينج` | `Pynite.Visualization.VisDeformedSpring` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_ديفورميد_ميمبير` | `Pynite.Visualization.VisDeformedMember` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_ديفورميد_نود` | `Pynite.Visualization.VisDeformedNode` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_سبرينج` | `Pynite.Visualization.VisSpring` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_لوكال_كسيس` | `Pynite.Visualization.VisLocalCsys` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_مومينت` | `Pynite.Visualization.VisMoment` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_ميمبير` | `Pynite.Visualization.VisMember` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_ميمبير_دياجرام` | `Pynite.Visualization.VisMemberDiagram` | دالة |
+| `بينيت_فيسواليزاتيون_فيس_نود` | `Pynite.Visualization.VisNode` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D` | `Pynite.Quad3D.Quad3D` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_A_جاما` | `Pynite.Quad3D.Quad3D.A_gamma` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_A_فرق_ينف_DKMQ` | `Pynite.Quad3D.Quad3D.A_Delta_inv_DKMQ` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_A_في_فرق` | `Pynite.Quad3D.Quad3D.A_phi_Delta` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_A_و` | `Pynite.Quad3D.Quad3D.A_u` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_B_ب` | `Pynite.Quad3D.Quad3D.B_b` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_B_ب_بيتا` | `Pynite.Quad3D.Quad3D.B_b_beta` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_B_ب_فرق_بيتا` | `Pynite.Quad3D.Quad3D.B_b_Delta_beta` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_B_س` | `Pynite.Quad3D.Quad3D.B_s` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_B_س_جاما` | `Pynite.Quad3D.Quad3D.B_s_gamma` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_B_م` | `Pynite.Quad3D.Quad3D.B_m` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_D` | `Pynite.Quad3D.Quad3D.D` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_F` | `Pynite.Quad3D.Quad3D.F` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_FER` | `Pynite.Quad3D.Quad3D.FER` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_J` | `Pynite.Quad3D.Quad3D.J` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_L_ك` | `Pynite.Quad3D.Quad3D.L_k` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_N_جاما` | `Pynite.Quad3D.Quad3D.N_gamma` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_N_ي` | `Pynite.Quad3D.Quad3D.N_i` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_P_ك` | `Pynite.Quad3D.Quad3D.P_k` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_T` | `Pynite.Quad3D.Quad3D.T` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_د` | `Pynite.Quad3D.Quad3D.d` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_دير_كوس` | `Pynite.Quad3D.Quad3D.dir_cos` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_شير` | `Pynite.Quad3D.Quad3D.shear` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_ف` | `Pynite.Quad3D.Quad3D.f` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_في_ك` | `Pynite.Quad3D.Quad3D.phi_k` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_فير` | `Pynite.Quad3D.Quad3D.fer` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_كم` | `Pynite.Quad3D.Quad3D.Cm` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_كو` | `Pynite.Quad3D.Quad3D.Co` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_كي` | `Pynite.Quad3D.Quad3D.Ke` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_كي_2` | `Pynite.Quad3D.Quad3D.ke` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_كي_ب` | `Pynite.Quad3D.Quad3D.ke_b` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_كي_م` | `Pynite.Quad3D.Quad3D.ke_m` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_مومينت` | `Pynite.Quad3D.Quad3D.moment` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_ميمبران` | `Pynite.Quad3D.Quad3D.membrane` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_هب` | `Pynite.Quad3D.Quad3D.Hb` | دالة |
+| `بينيت_كواد_3_D_كواد_3_D_هس` | `Pynite.Quad3D.Quad3D.Hs` | دالة |
+| `بينيت_مات_فاونداتيون_مات_فاونداتيون` | `Pynite.MatFoundation.MatFoundation` | دالة |
+| `بينيت_مات_فاونداتيون_مات_فاونداتيون_أضف_ريكت_وبينينج` | `Pynite.MatFoundation.MatFoundation.add_rect_opening` | دالة |
+| `بينيت_مات_فاونداتيون_مات_فاونداتيون_أضف_مات_بت_حمّل` | `Pynite.MatFoundation.MatFoundation.add_mat_pt_load` | دالة |
+| `بينيت_مات_فاونداتيون_مات_فاونداتيون_جينيرات` | `Pynite.MatFoundation.MatFoundation.generate` | دالة |
+| `بينيت_مات_فاونداتيون_مات_فاونداتيون_سويل_بريسور` | `Pynite.MatFoundation.MatFoundation.soil_pressure` | دالة |
+| `بينيت_ماتيريال_ماتيريال` | `Pynite.Material.Material` | دالة |
+| `بينيت_ميش_انولوس_ترانس_رينج_ميش` | `Pynite.Mesh.AnnulusTransRingMesh` | دالة |
+| `بينيت_ميش_انولوس_ترانس_رينج_ميش_جينيرات` | `Pynite.Mesh.AnnulusTransRingMesh.generate` | دالة |
+| `بينيت_ميش_انولوس_رينج_ميش` | `Pynite.Mesh.AnnulusRingMesh` | دالة |
+| `بينيت_ميش_انولوس_رينج_ميش_جينيرات` | `Pynite.Mesh.AnnulusRingMesh.generate` | دالة |
+| `بينيت_ميش_انولوس_ميش` | `Pynite.Mesh.AnnulusMesh` | دالة |
+| `بينيت_ميش_انولوس_ميش_جينيرات` | `Pynite.Mesh.AnnulusMesh.generate` | دالة |
+| `بينيت_ميش_تشيك_ميش_ينتيجريتي` | `Pynite.Mesh.check_mesh_integrity` | دالة |
+| `بينيت_ميش_ريكت_وبينينج` | `Pynite.Mesh.RectOpening` | دالة |
+| `بينيت_ميش_ريكتانجل_ميش` | `Pynite.Mesh.RectangleMesh` | دالة |
+| `بينيت_ميش_ريكتانجل_ميش_أضف_ريكت_وبينينج` | `Pynite.Mesh.RectangleMesh.add_rect_opening` | دالة |
+| `بينيت_ميش_ريكتانجل_ميش_جينيرات` | `Pynite.Mesh.RectangleMesh.generate` | دالة |
+| `بينيت_ميش_ريكتانجل_ميش_نود_لوكال_كوردس` | `Pynite.Mesh.RectangleMesh.node_local_coords` | دالة |
+| `بينيت_ميش_سيليندير_رينج_ميش` | `Pynite.Mesh.CylinderRingMesh` | دالة |
+| `بينيت_ميش_سيليندير_رينج_ميش_جينيرات` | `Pynite.Mesh.CylinderRingMesh.generate` | دالة |
+| `بينيت_ميش_سيليندير_ميش` | `Pynite.Mesh.CylinderMesh` | دالة |
+| `بينيت_ميش_سيليندير_ميش_جينيرات` | `Pynite.Mesh.CylinderMesh.generate` | دالة |
+| `بينيت_ميش_فروستروم_ميش` | `Pynite.Mesh.FrustrumMesh` | دالة |
+| `بينيت_ميش_فروستروم_ميش_جينيرات` | `Pynite.Mesh.FrustrumMesh.generate` | دالة |
+| `بينيت_ميش_ميش` | `Pynite.Mesh.Mesh` | دالة |
+| `بينيت_ميش_ميش_أدنى_شير` | `Pynite.Mesh.Mesh.min_shear` | دالة |
+| `بينيت_ميش_ميش_أدنى_مومينت` | `Pynite.Mesh.Mesh.min_moment` | دالة |
+| `بينيت_ميش_ميش_أدنى_ميمبران` | `Pynite.Mesh.Mesh.min_membrane` | دالة |
+| `بينيت_ميش_ميش_أقصى_شير` | `Pynite.Mesh.Mesh.max_shear` | دالة |
+| `بينيت_ميش_ميش_أقصى_مومينت` | `Pynite.Mesh.Mesh.max_moment` | دالة |
+| `بينيت_ميش_ميش_أقصى_ميمبران` | `Pynite.Mesh.Mesh.max_membrane` | دالة |
+| `بينيت_ميش_ميش_جينيرات` | `Pynite.Mesh.Mesh.generate` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D` | `Pynite.Member3D.Member3D` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_D` | `Pynite.Member3D.Member3D.D` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_F` | `Pynite.Member3D.Member3D.F` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_FER` | `Pynite.Member3D.Member3D.FER` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_L` | `Pynite.Member3D.Member3D.L` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_M` | `Pynite.Member3D.Member3D.M` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_T` | `Pynite.Member3D.Member3D.T` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أدنى_اكسيال` | `Pynite.Member3D.Member3D.min_axial` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أدنى_توركوي` | `Pynite.Member3D.Member3D.min_torque` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أدنى_ديفليكتيون` | `Pynite.Member3D.Member3D.min_deflection` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أدنى_شير` | `Pynite.Member3D.Member3D.min_shear` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أدنى_مومينت` | `Pynite.Member3D.Member3D.min_moment` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أقصى_اكسيال` | `Pynite.Member3D.Member3D.max_axial` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أقصى_توركوي` | `Pynite.Member3D.Member3D.max_torque` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أقصى_ديفليكتيون` | `Pynite.Member3D.Member3D.max_deflection` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أقصى_شير` | `Pynite.Member3D.Member3D.max_shear` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_أقصى_مومينت` | `Pynite.Member3D.Member3D.max_moment` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_اكسيال` | `Pynite.Member3D.Member3D.axial` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_اكسيال_اري` | `Pynite.Member3D.Member3D.axial_array` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_بلوت_اكسيال` | `Pynite.Member3D.Member3D.plot_axial` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_بلوت_توركوي` | `Pynite.Member3D.Member3D.plot_torque` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_بلوت_ديفليكتيون` | `Pynite.Member3D.Member3D.plot_deflection` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_بلوت_ريل_ديفليكتيون` | `Pynite.Member3D.Member3D.plot_rel_deflection` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_بلوت_شير` | `Pynite.Member3D.Member3D.plot_shear` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_بلوت_مومينت` | `Pynite.Member3D.Member3D.plot_moment` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_توركوي` | `Pynite.Member3D.Member3D.torque` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_توركوي_اري` | `Pynite.Member3D.Member3D.torque_array` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_د` | `Pynite.Member3D.Member3D.d` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_ديفليكتيون` | `Pynite.Member3D.Member3D.deflection` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_ديفليكتيون_اري` | `Pynite.Member3D.Member3D.deflection_array` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_ريل_ديفليكتيون` | `Pynite.Member3D.Member3D.rel_deflection` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_ريل_ديفليكتيون_اري` | `Pynite.Member3D.Member3D.rel_deflection_array` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_شير` | `Pynite.Member3D.Member3D.shear` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_شير_اري` | `Pynite.Member3D.Member3D.shear_array` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_ف` | `Pynite.Member3D.Member3D.f` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_فير` | `Pynite.Member3D.Member3D.fer` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_كج` | `Pynite.Member3D.Member3D.Kg` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_كج_2` | `Pynite.Member3D.Member3D.kg` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_كم` | `Pynite.Member3D.Member3D.Km` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_كم_2` | `Pynite.Member3D.Member3D.km` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_كونسيستينت_م` | `Pynite.Member3D.Member3D.consistent_m` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_كي` | `Pynite.Member3D.Member3D.Ke` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_كي_2` | `Pynite.Member3D.Member3D.ke` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_لامب` | `Pynite.Member3D.Member3D.lamb` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_لومبيد_م` | `Pynite.Member3D.Member3D.lumped_m` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_م` | `Pynite.Member3D.Member3D.m` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_مومينت` | `Pynite.Member3D.Member3D.moment` | دالة |
+| `بينيت_ميمبير_3_D_ميمبير_3_D_مومينت_اري` | `Pynite.Member3D.Member3D.moment_array` | دالة |
+| `بينيت_نود_3_D_نود_3_D` | `Pynite.Node3D.Node3D` | دالة |
+| `بينيت_نود_3_D_نود_3_D_M` | `Pynite.Node3D.Node3D.M` | دالة |
+| `بينيت_نود_3_D_نود_3_D_ديستانك` | `Pynite.Node3D.Node3D.distance` | دالة |
+| `بينيت_VTK_وريتير_TYPE_تشيكينج` | `Pynite.VTKWriter.TYPE_CHECKING` | ثابت |
+| `بينيت_اناليسيس_TYPE_تشيكينج` | `Pynite.Analysis.TYPE_CHECKING` | ثابت |
+| `بينيت_بلات_3_D_TYPE_تشيكينج` | `Pynite.Plate3D.TYPE_CHECKING` | ثابت |
+| `بينيت_بيم_سيج_Z_TYPE_تشيكينج` | `Pynite.BeamSegZ.TYPE_CHECKING` | ثابت |
+| `بينيت_تري_3_D_TYPE_تشيكينج` | `Pynite.Tri3D.TYPE_CHECKING` | ثابت |
+| `بينيت_ثابت_نهاية_ريكتيونس_TYPE_تشيكينج` | `Pynite.FixedEndReactions.TYPE_CHECKING` | ثابت |
+| `بينيت_ريبورتينج_TYPE_تشيكينج` | `Pynite.Reporting.TYPE_CHECKING` | ثابت |
+| `بينيت_سبرينج_3_D_TYPE_تشيكينج` | `Pynite.Spring3D.TYPE_CHECKING` | ثابت |
+| `بينيت_سيكتيون_TYPE_تشيكينج` | `Pynite.Section.TYPE_CHECKING` | ثابت |
+| `بينيت_فيس_ميمبير_TYPE_تشيكينج` | `Pynite.PhysMember.TYPE_CHECKING` | ثابت |
+| `بينيت_كواد_3_D_TYPE_تشيكينج` | `Pynite.Quad3D.TYPE_CHECKING` | ثابت |
+| `بينيت_ماتيريال_TYPE_تشيكينج` | `Pynite.Material.TYPE_CHECKING` | ثابت |
+| `بينيت_ميش_TYPE_تشيكينج` | `Pynite.Mesh.TYPE_CHECKING` | ثابت |
+| `بينيت_ميمبير_3_D_TYPE_تشيكينج` | `Pynite.Member3D.TYPE_CHECKING` | ثابت |
+| `بينيت_نود_3_D_TYPE_تشيكينج` | `Pynite.Node3D.TYPE_CHECKING` | ثابت |

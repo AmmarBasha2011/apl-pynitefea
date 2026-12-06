@@ -1,0 +1,20 @@
+{
+  "name": "pynitefea",
+  "package": "PyNiteFEA",
+  "version": "1.0.0",
+  "title": "مكتبة pynitefea — مكتبة Pynite للغة APL للغة APL",
+  "description": "مكتبة Pynite للغة APL. كلمات عربية للغة APL تلف حزمة Pynite.",
+  "entry": "pynitefea_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyNiteFEA"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynitefea"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynitefea"
+}
